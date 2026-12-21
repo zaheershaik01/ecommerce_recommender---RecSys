@@ -1,0 +1,49 @@
+product_id,product_name,price,category,description
+P001,Wireless Headphones,79.99,Electronics,Noise reducing headphones for music calls and travel.
+P002,Bluetooth Speaker,49.99,Electronics,Portable speaker with clear sound for home and outdoor listening.
+P003,Mechanical Keyboard,89.99,Electronics,Responsive keyboard for coding gaming and office work.
+P004,4K Monitor,279.99,Electronics,High resolution display for work design and entertainment.
+P005,USB-C Hub,34.99,Electronics,Multiport adapter for connecting laptops to displays and accessories.
+P006,Smart Watch,129.99,Electronics,Wearable device for notifications fitness activity and health tracking.
+P007,HD Webcam,59.99,Electronics,Web camera for video calls online classes and streaming.
+P008,Power Bank,29.99,Electronics,Portable battery charger for phones and other mobile devices.
+P009,Data Science Handbook,39.99,Books,Practical introduction to data analysis statistics and machine learning.
+P010,Python Programming Guide,29.99,Books,Beginner friendly guide to Python programming and writing useful scripts.
+P011,Deep Learning Foundations,44.99,Books,Explains neural networks deep learning models and artificial intelligence.
+P012,Atomic Habits,18.99,Books,Self improvement ideas for building small habits and lasting routines.
+P013,Clean Code,34.99,Books,Software engineering advice for readable maintainable programming.
+P014,Machine Learning Basics,32.99,Books,An accessible introduction to machine learning algorithms and data.
+P015,The Pragmatic Programmer,39.99,Books,Practical software development techniques for professional programmers.
+P016,Design of Everyday Things,24.99,Books,Design principles for making everyday products clear and easy to use.
+P017,French Press Coffee Maker,24.99,Home & Kitchen,Glass coffee press for making fresh rich coffee at home.
+P018,Air Fryer,99.99,Home & Kitchen,Kitchen appliance for cooking crispy meals with less oil.
+P019,Stainless Steel Bottle,19.99,Home & Kitchen,Reusable insulated bottle for keeping drinks cold or warm.
+P020,Adjustable Desk Lamp,34.99,Home & Kitchen,Dimmable task light for reading studying and working at a desk.
+P021,Chef Knife Set,54.99,Home & Kitchen,Sharp kitchen knives for chopping slicing and preparing food.
+P022,Cotton Bedsheet Set,49.99,Home & Kitchen,Soft cotton bedding set for a comfortable bedroom.
+P023,Ceramic Cookware,79.99,Home & Kitchen,Nonstick pots and pans for everyday cooking and easy cleaning.
+P024,Storage Organizer,22.99,Home & Kitchen,Stackable home organizer for keeping rooms and shelves tidy.
+P025,Yoga Mat,26.99,Sports & Outdoors,Non slip exercise mat for yoga stretching and home workouts.
+P026,Running Shoes,84.99,Sports & Outdoors,Lightweight running shoes with cushioning for daily training.
+P027,Adjustable Dumbbells,149.99,Sports & Outdoors,Strength training weights for a compact home gym.
+P028,Fitness Tracker,69.99,Sports & Outdoors,Activity band for tracking steps workouts sleep and heart rate.
+P029,Hiking Backpack,74.99,Sports & Outdoors,Outdoor backpack with storage for hiking camping and travel.
+P030,Resistance Bands,16.99,Sports & Outdoors,Portable strength exercise bands for stretching and fitness.
+P031,Camping Tent,119.99,Sports & Outdoors,Weather resistant tent for camping and outdoor adventures.
+P032,Cycling Helmet,54.99,Sports & Outdoors,Protective helmet for road cycling commuting and bike rides.
+P033,Sunscreen SPF 50,17.99,Beauty & Personal Care,Daily sun protection lotion for outdoor activities and skin care.
+P034,Daily Moisturizer,21.99,Beauty & Personal Care,Hydrating face cream for a simple everyday skin care routine.
+P035,Gentle Face Cleanser,14.99,Beauty & Personal Care,Mild cleanser for washing the face and removing daily impurities.
+P036,Hair Dryer,39.99,Beauty & Personal Care,Compact hair dryer with adjustable heat for home grooming.
+P037,Electric Toothbrush,44.99,Beauty & Personal Care,Rechargeable toothbrush for an easy daily oral care routine.
+P038,Body Lotion,12.99,Beauty & Personal Care,Moisturizing body lotion for soft skin and daily personal care.
+P039,Vitamin C Serum,24.99,Beauty & Personal Care,Face serum for a brightening skin care routine.
+P040,Beard Trimmer,32.99,Beauty & Personal Care,Adjustable grooming trimmer for beard shaping and personal care.
+P041,Cotton T-shirt,19.99,Fashion,Comfortable everyday cotton shirt for casual outfits.
+P042,Denim Jeans,54.99,Fashion,Classic denim trousers for everyday casual wear.
+P043,Running Jacket,64.99,Fashion,Lightweight jacket for running workouts and outdoor exercise.
+P044,Casual Sneakers,59.99,Fashion,Comfortable shoes for walking travel and daily outfits.
+P045,Classic Backpack,42.99,Fashion,Everyday bag for carrying a laptop books and personal items.
+P046,Polarized Sunglasses,29.99,Fashion,UV protective sunglasses for driving travel and outdoor style.
+P047,Winter Hoodie,38.99,Fashion,Warm hooded sweatshirt for relaxed everyday clothing.
+P048,Canvas Tote,14.99,Fashion,Reusable shoulder bag for shopping books and daily errands.
